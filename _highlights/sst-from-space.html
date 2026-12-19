@@ -1,0 +1,176 @@
+---
+layout: ocean
+kind: Science story
+title: "Taking the ocean’s temperature from space"
+description: "MetOp-B measured the same patch of the North Atlantic twice. Why did only one reading make it onto the daytime map?"
+publication_date: "2026-12-19"
+image: /images/sst-from-space.png
+alt: "A pink swath crosses the North Atlantic as sea surface temperatures accumulate across the Pacific, Atlantic and Indian oceans."
+credit: "Jan-Erik Tesdal · MetOp-B / OSI SAF"
+action: Watch the satellite passes
+---
+<p class="lead">Just before midnight on 16 October 2018, the satellite MetOp-B measured 24.6°C at the ocean surface southwest of the Azores. Twelve hours later it measured 25.2°C at the same spot. Both readings went into the files for 17 October. Only one made it onto the daytime map.</p>
+
+<style>
+  .sst-story .sst-frame { position: relative; background: #faf9f6; }
+  .sst-story video { display: block; width: 100%; height: auto; aspect-ratio: 13 / 10; }
+  .sst-story .sst-locator { position: absolute; left: 58.24%; top: 36.77%; transform: translate(-50%,-50%); width: max(4.2%, 17px); aspect-ratio: 1; border-radius: 50%; border: 2px solid white; box-shadow: 0 0 0 2px var(--ink), inset 0 0 0 1px var(--ink); pointer-events: none; }
+  .sst-story .sst-north { left: 65.39%; top: 20.97%; border-radius: 2px; width: max(3.2%, 14px); }
+  .sst-story .sst-stops { display: grid; grid-template-columns: repeat(4,1fr); gap: 7px; margin: 12px 0 0; }
+  .sst-story button { font-size: 15px; font-weight: 600; line-height: 1.3; min-height: 44px; padding: 9px 5px; background: var(--mist); color: var(--sea); border: 1px solid var(--line); border-radius: 5px; }
+  .sst-story button:hover, .sst-story button[aria-current] { color: white; background: var(--sea); border-color: var(--sea); }
+  .sst-story .sst-load { position: absolute; top: 57%; left: 50%; transform: translate(-50%, -50%); width: max-content; max-width: 90%; padding: 12px 18px; border: 2px solid white; color: white; background: var(--ink); }
+  .sst-story .sst-load:disabled { cursor: progress; }
+  .sst-story details { margin: 26px 0; border-block: 1px solid var(--line); padding: 16px 0; font-size: 16px; }
+  .sst-story summary { color: var(--sea); cursor: pointer; font-weight: 600; }
+  .sst-story summary + p { margin-top: 12px; }
+  .sst-story .sst-source { font-size: 15px; color: #425e6d; margin-top: 26px; }
+  @media (max-width: 650px) { .sst-story .sst-stops { grid-template-columns: 1fr 1fr; } }
+</style>
+<div class="sst-story">
+  <p>Watch the small ring in the North Atlantic. About nine seconds in, a bright pink strip crosses it and disappears. When the strip returns, look at the colour it leaves behind.</p>
+  <figure>
+    <div class="sst-frame">
+      <video controls playsinline preload="none" width="1300" height="1000" poster="../../images/sst-from-space-day.png" src="{{ '/files/sst-from-space-day.mp4' | relative_url }}" aria-label="Two passes over the North Atlantic as the 17 October daytime sea surface temperature map fills in" aria-describedby="sst-day-caption">
+        <a href="{{ '/files/sst-from-space-day.mp4' | relative_url }}">Watch the 17 October animation</a>
+      </video>
+      <span class="sst-locator" aria-hidden="true"></span>
+    </div>
+    <div class="sst-stops" role="group" aria-label="Pause at a moment in the crossing" hidden>
+      <button type="button" data-time="9.04">Night pass</button>
+      <button type="button" data-time="9.76">After night pass</button>
+      <button type="button" data-time="26.92">Day pass</button>
+      <button type="button" data-time="27.52">After day pass</button>
+    </div>
+    <figcaption id="sst-day-caption">17 October 2018 · 38.5 seconds. Pink marks readings from the previous 15 minutes. The moving grey shade shows where the model estimates little or no sunlight. The scale at right gives sea surface temperature (SST) in kelvin. The ring marks 32°N, 40°W on the ocean model grid. <a href="{{ '/images/sst-from-space-day.png' | relative_url }}">Day pass</a> · <a href="{{ '/images/sst-from-space-map.png' | relative_url }}">Completed map</a></figcaption>
+  </figure>
+
+  <h2>How the pink strip forms</h2>
+  <p>As MetOp-B travels between the Arctic and Antarctic, its scanner sweeps from side to side. Each sweep adds a narrow line to a broad strip called a <em>swath</em>. Earth turns beneath the satellite, so the next orbit brings a different stretch of ocean into view.</p>
+  <p>The sea surface gives off heat as infrared radiation, even at night. By measuring how much reaches the satellite at several wavelengths, scientists can estimate the temperature at the surface. Clouds can block that view. The pink strips trace the places where a temperature was available, so they can have holes even where the scanner passed overhead.</p>
+
+  <h2>Why the first reading disappears</h2>
+  <p>The map dated 17 October starts filling on the evening of the 16th. By the time I get the observations, they have been placed on a grid. The two files for that date are labelled midnight and noon UTC. Each gathers observations from about six hours on either side of that time. Together they cover roughly 18:00 UTC on the 16th to 18:00 on the 17th.</p>
+  <p>Why separate day from night? In calm weather, sunlight can <a href="https://essd.copernicus.org/articles/14/4111/2022/">warm a thin layer at the surface</a> while the water below stays cooler. To study daytime conditions, I use a <em>daytime mask</em> that checks how much sunlight the model estimates at each observation’s location and time.</p>
+  <p>At the ring, the first reading came at 23:43 UTC, in darkness. Once the pink faded, the map was blank there. At 12:05 UTC the next day, the Sun was high enough. The pink gave way to orange, and the 25.2°C reading stayed on the map. As night falls elsewhere, the shade dims earlier daytime readings without erasing them.</p>
+  <p>When the shading lifts at the end, the map holds <strong>260,387 ocean grid cells</strong> with a daytime reading. Two neighbouring patches of colour can represent measurements taken hours apart.</p>
+
+  <details>
+    <summary>How the observation time and daylight test work</summary>
+    <p>Each grid cell has a time offset in seconds, called <code>sst_dtime</code>. I add it to the file’s reference time. At the ring, subtracting 1,032 seconds from midnight gives 23:42:48 UTC on 16 October. Adding 303 seconds to noon gives 12:05:03 UTC on 17 October.</p>
+    <p>For the daylight test, I drop the fractional part of the signed offset in hours and add those whole hours to the reference time. Both offsets here become zero hours. The test uses the midnight and noon sunlight maps directly, without interpolation. The moving shade follows the hour on the animation clock.</p>
+    <p>The model estimates sunlight from location, season and time of day. A reading qualifies when the local value reaches 20% of that hour’s maximum across the grid. Even a low Sun above the horizon can fall short. If two readings qualify, the larger whole-hour offset wins, with the noon file breaking a tie. Each cell contributes at most once per map.</p>
+  </details>
+
+  <h2>What happens over a year?</h2>
+  <p>Now give each location one count for every day it had a daytime temperature. The ring still marks the spot near the Azores. Compare June and December at the small square farther north, in the Norwegian Sea. As the seasons turn, the grey shade retreats and advances. A satellite can keep passing over the same sea for months while the daytime count stands still.</p>
+  <figure>
+    <div class="sst-frame">
+      <video playsinline muted preload="none" width="936" height="720" poster="../../images/sst-from-space-year.png" aria-label="Daily MetOp-B swaths and cumulative number of days with daytime SST in 2018" aria-describedby="sst-year-caption">
+        <a href="{{ '/images/sst-from-space-counts.png' | relative_url }}">View the 2018 map</a>
+      </video>
+      <button class="sst-load" type="button" aria-live="polite" hidden>▶ Play the year · 48.5 MB</button>
+      <div class="sst-parts" hidden>
+        {% for i in (1..8) %}<a href="{{ '/files/sst-from-space-year-' | append: i | append: '.bin' | relative_url }}">Part {{ i }}</a>{% endfor %}
+      </div>
+      <span class="sst-locator" aria-hidden="true"></span>
+      <span class="sst-locator sst-north" aria-hidden="true"></span>
+    </div>
+    <noscript>Enable JavaScript to play the annual animation, or use the still maps below.</noscript>
+    <div class="sst-stops" role="group" aria-label="Pause on a date in 2018" hidden>
+      <button type="button" data-time="343.51">21 June</button>
+      <button type="button" data-time="579.51">17 October</button>
+      <button type="button" data-time="709.51">21 December</button>
+      <button type="button" data-time="731">Final count</button>
+    </div>
+    <figcaption id="sst-year-caption">All 365 daily maps of 2018 · 12 minutes 13 seconds. Each day takes two seconds. Pink still marks recent readings. The other colours now count days with a daytime SST, from purple to yellow. The scale grows with the largest count, so check the numbers at right when comparing dates. <a href="{{ '/images/sst-from-space-year.png' | relative_url }}">June swath</a> · <a href="{{ '/images/sst-from-space-counts.png' | relative_url }}">Year-end map</a></figcaption>
+  </figure>
+
+  <p>At the ring southwest of the Azores, the count reached <strong>267 days</strong>. Across all grid cells with at least one daytime reading, the median was just 112 days.</p>
+  <p>What happened on the other 98 days at the ring? On 61 days the satellite supplied a temperature only when the light was too weak. On 37 days neither file had a temperature there. The files alone cannot tell us whether clouds, the path of the satellite or earlier quality checks caused a particular gap.</p>
+  <p>At the square in the Norwegian Sea (70°N, 5°E), the contrast is sharper. In June, the files contained a temperature on 19 days and the daytime map kept 11. In December, the files contained a temperature on <strong>23 days</strong>. The daytime map kept <strong>none</strong>.</p>
+  <p>If I averaged all 97 daytime readings from that northern location, December would have no say in the answer. Before I compare two places on an annual temperature map, I want to know which seasons went into each average.</p>
+  <p class="sst-source">Animations by Jan-Erik Tesdal using the COMET project’s gridded version of the <a href="https://podaac.jpl.nasa.gov/dataset/AVHRR_SST_METOP_B_GLB-OSISAF-L3C-v1.0">EUMETSAT OSI SAF MetOp-B AVHRR Level 3C sea surface temperature data</a> (2016, DOI 10.5067/GHGMB-3CO02).</p>
+  <p><a href="{{ '/highlights/ocean-reanalysis/' | relative_url }}">How ocean reanalyses combine observations and models</a></p>
+</div>
+
+<script>
+  document.querySelectorAll('.sst-story figure').forEach(figure => {
+    const video = figure.querySelector('video');
+    const stops = figure.querySelector('.sst-stops');
+    if (!video.canPlayType('video/mp4; codecs="avc1.640028"')) return;
+    const load = figure.querySelector('.sst-load');
+    let pendingTime;
+    let loading;
+    let startPlayback = false;
+
+    // Each part contains consecutive bytes of the same MP4. Preserve their order.
+    async function loadYear() {
+      const parts = Array.from(figure.querySelectorAll('.sst-parts a'));
+      let done = 0;
+      load.disabled = true;
+      load.textContent = 'Loading the year…';
+      try {
+        const buffers = await Promise.all(parts.map(async part => {
+          const response = await fetch(part.href);
+          if (!response.ok) throw new Error('Part unavailable');
+          const data = await response.arrayBuffer();
+          load.textContent = 'Loading the year · ' + (++done) + ' of ' + parts.length;
+          return data;
+        }));
+        const film = new Blob(buffers, {type: 'video/mp4'});
+        if (film.size !== 48525677) throw new Error('Incomplete video');
+        video.src = URL.createObjectURL(film);
+        video.controls = true;
+        video.preload = 'auto';
+        load.hidden = true;
+        video.load();
+        if (startPlayback) video.play().catch(() => { /* Native controls remain available. */ });
+      } catch {
+        load.textContent = 'Couldn’t load the year · Retry';
+        loading = undefined;
+      } finally {
+        load.disabled = false;
+      }
+    }
+    if (load) {
+      load.hidden = false;
+      load.addEventListener('click', () => {
+        pendingTime = undefined;
+        startPlayback = true;
+        loading = loadYear();
+      });
+    }
+
+    function seek() {
+      if (pendingTime === undefined) return;
+      video.currentTime = pendingTime;
+      pendingTime = undefined;
+    }
+    video.addEventListener('loadedmetadata', seek);
+    const buttons = Array.from(stops.querySelectorAll('button'));
+    function reset() {
+      buttons.forEach(button => button.removeAttribute('aria-current'));
+    }
+    video.addEventListener('play', reset);
+    video.addEventListener('seeked', () => {
+      reset();
+      const match = buttons.find(button => Math.abs(video.currentTime - Number(button.dataset.time)) < 0.06);
+      if (video.paused && match) match.setAttribute('aria-current', 'true');
+    });
+    buttons.forEach(button => button.addEventListener('click', () => {
+      video.pause();
+      pendingTime = Number(button.dataset.time);
+      startPlayback = false;
+      if (load && !video.src) {
+        if (!loading) loading = loadYear();
+      } else if (video.readyState) {
+        seek();
+      } else if (video.preload === 'none') {
+        video.preload = 'auto';
+        video.load();
+      }
+    }));
+    stops.hidden = false;
+  });
+</script>
