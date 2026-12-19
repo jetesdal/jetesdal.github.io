@@ -1,0 +1,1 @@
+{{ include.item.kind }}{% if include.item.kind == 'Software' %} release{% endif %} · <time datetime="{{ include.item.publication_date }}">{{ include.item.publication_date | date: '%-d %b %Y' }}</time>

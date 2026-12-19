@@ -1,0 +1,30 @@
+---
+layout: ocean
+kind: Poster
+title: Ocean reanalysis and data assimilation
+description: How much do ocean reanalyses differ in their estimates of sea-level rise from thermal expansion?
+publication_date: "2026-02-23"
+image: /images/thermosteric-sea-level.png
+cover: thermosteric
+alt: Four ocean reanalyses and an observation-based estimate show a rise in global mean thermosteric sea level, with the largest increase in GLORYS12V1.
+# Trends in mm/year printed in the legend of fig05_timeseries_comp.png.
+thermosteric_trends:
+  - { product: GLORYS12V1, rate: 1.98 }
+  - { product: GLORYS2V4, rate: 1.74 }
+  - { product: ORAS5, rate: 1.72 }
+  - { product: C-GLORSv7, rate: 1.32 }
+  - { product: Cheng et al., rate: 1.02, reference: true }
+action: About the OSM 2026 poster
+---
+{% assign poster = site.data.cv.presentations | where: 'date', page.publication_date | first %}
+<p class="lead">As seawater warms, it expands. Estimating how much this raises global sea level is difficult because measurements of ocean temperature are unevenly distributed in space and time.</p>
+<p>Ocean reanalyses combine observations with numerical models through data assimilation. Research at CMCC compares estimates of thermal expansion across reanalyses to distinguish differences among the systems from biases they may share.</p>
+<h2>How much do the estimates differ?</h2>
+<p>For the upper 2,000 m of the ocean, the four reanalyses shown here give rates of global mean thermosteric sea-level rise ranging from 1.32 to 1.98 mm per year over 1993–2021. The observation-based estimate from Cheng et al. (2017) is 1.02 mm per year over the same period.</p>
+<figure>
+  <a href="{{ page.image | relative_url }}"><img src="{{ page.image | relative_url }}" width="1883" height="1016" style="height: auto" alt="{{ page.alt | escape }}"></a>
+  <figcaption>Global mean thermosteric sea level relative to the 2006–2015 mean. The coloured lines show four reanalyses and the black line shows the observation-based estimate. The trends in the legend use the years common to all five records. <a href="{{ page.image | relative_url }}">View the full-size figure</a>.</figcaption>
+</figure>
+<h2>Ocean Sciences Meeting 2026</h2>
+<p>{{ poster.name }}<br>{{ poster.event }} · {{ poster.location }} · {{ page.publication_date | date: '%-d %B %Y' }}</p>
+<p><a class="more" href="{{ poster.url }}">View the poster {% include symbol.html name="external" %}</a></p>

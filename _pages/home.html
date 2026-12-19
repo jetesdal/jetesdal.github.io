@@ -1,0 +1,15 @@
+---
+title: Research highlights
+layout: ocean
+permalink: /
+---
+{% include highlight-cards.html home=true %}
+<section class="tint" aria-labelledby="recent">
+  <div class="wrap">
+    <div class="section-head"><h2 id="recent">Recent publications</h2><a class="more" href="{{ '/publications/' | relative_url }}">All publications {% include symbol.html name="arrow" %}</a></div>
+    {% assign recent = site.data.cv.accepted | concat: site.data.cv.publications %}
+    {% for paper in recent limit:3 %}
+      {% include paper.html paper=paper %}
+    {% endfor %}
+  </div>
+</section>

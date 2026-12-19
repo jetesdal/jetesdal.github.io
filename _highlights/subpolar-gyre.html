@@ -1,0 +1,36 @@
+---
+layout: ocean
+kind: Animation
+title: Sea surface height in the subpolar gyre
+description: Annual maps of June–October absolute dynamic topography across the North Atlantic, 2004–2015.
+image: /images/gyre-height.png
+cover: gyre
+publication_date: "2018-04-01"
+part_of: /highlights/north-atlantic/
+---
+<p class="lead">Each map shows the average height of the sea surface from June through October in a single year. The low region south of Greenland changes shape from one year to the next.</p>
+<figure>
+  <div class="map-player" hidden>
+    <svg class="map-window" viewBox="96 47 677 299" role="img" aria-label="June to October mean absolute dynamic topography in the subpolar North Atlantic">
+      <image href="{{ page.image | relative_url }}" width="2376" height="1540"/>
+    </svg>
+    <div class="map-controls">
+      <button class="button" type="button" id="play">Play</button>
+      <input id="year" type="range" min="2004" max="2015" value="2004" aria-label="Year">
+      <output for="year">2004</output>
+    </div>
+    <div class="legend">
+      <svg class="scale" aria-hidden="true" viewBox="0 0 711 16" preserveAspectRatio="none">
+        <image href="{{ page.image | relative_url }}" width="2376" height="1540" transform="matrix(0 1 -1 0 760 -2195)"/>
+      </svg>
+      <div class="ticks"><span>−0.6</span><span>−0.4</span><span>−0.2</span><span>0</span><span>0.2</span></div>
+      <p>Absolute dynamic topography (m)</p>
+    </div>
+  </div>
+  <noscript><img src="{{ page.image | relative_url }}" alt="Twelve maps of June–October mean sea surface height from 2004 to 2015."></noscript>
+  <figcaption>Annual panels from <a href="https://doi.org/10.1175/JCLI-D-17-0532.1">Journal of Climate (2018), figure 15</a>. <a href="{{ page.image | relative_url }}">View all 12 maps with coordinates and the original scale</a>.</figcaption>
+</figure>
+<h2>Reading the maps</h2>
+<p>The colours show absolute dynamic topography, the height of the sea surface relative to the geoid, in metres. Blue and purple mark lower elevations. The same scale applies every year.</p>
+<p>Satellite measurements of sea level anomalies were added to the mean dynamic topography for 1993–2012. The animation steps through the published seasonal averages without interpolating between years.</p>
+<p><a href="{{ '/highlights/north-atlantic/' | relative_url }}">How did salinity change across the gyre?</a></p>

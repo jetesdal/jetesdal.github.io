@@ -1,3 +1,28 @@
+# Ocean research
+
+This is the source for [jetesdal.github.io](https://jetesdal.github.io/). The site uses Jekyll and GitHub Pages.
+
+## Local review
+
+With Ruby, Bundler, the Gemfile dependencies and Python 3 installed, run `python3 scripts/preview.py`. Open `local/preview/index.html` in a browser. This creates a file-based preview with working internal links. Nothing is published. For live editing, run `bundle exec jekyll serve` instead.
+
+## Updating the site
+
+- Home and Research share the entries in `_highlights/`. Research lists every distinct entry in reverse chronological order. Home automatically features the first entry and shows the next three below it. Rebuild the preview after editing.
+- For a new entry, copy a file in `_highlights/` and update its title, description, kind, image, source links and body. Add `alt` and `credit` for the banner image where appropriate. Set `publication_date: "YYYY-MM-DD"` to the paper’s first online publication date, or use the issue date when unavailable. Use the presentation date for a poster, the posting date for a preprint and the first non-prerelease version for software. When a preprint is published, update the existing entry’s kind and date.
+- Keep each paper’s topic, figures and story together. For a separate animation or other companion page, set `part_of` to the parent entry’s URL, such as `/highlights/north-atlantic/`. Research links to the companion under that entry. Omit `part_of` for a standalone entry.
+- The animation uses the exact panel and colour scale positions of the 2018 figure in `assets/js/ocean.js`.
+- The reanalysis story uses the original OSM 2026 time series (`fig05_timeseries_comp.png`, stored as `images/thermosteric-sea-level.png`). Its `thermosteric_trends` values come from the figure legend for 1993–2021, in mm per year for the upper 2,000 m. Home displays the comparison when this entry is first.
+- Edit the bio in `_pages/about.md`, the Research introduction in `_pages/research.html` and contact links in `_config.yml`.
+- Edit `_data/cv.json` for jobs, education, teaching, software, publications and presentations. Add new items first. Move accepted papers to `publications` once they have journal details and a DOI. Keep a paper’s `topic` when moving it so the related research link stays current.
+- Copy the latest compiled CV into `files/cv.pdf` when the source CV changes. The CV page links to this file.
+- The active layout, styles and navigation are in `_layouts/ocean.html`, `assets/css/ocean.css` and `_data/navigation.yml`. The original Academic Pages sample collections are excluded from the build. Its legacy Markdown-to-JSON script would overwrite the curated CV data.
+
+The original site used [Academic Pages](https://github.com/academicpages/academicpages.github.io). The Northwest Atlantic image used in default link previews comes from Suomi NPP. The [Landsat 8 image](https://science.nasa.gov/earth/earth-observatory/autotrophs-abound-in-arctic-waters-148552/) is by Joshua Stevens, NASA Earth Observatory, using data from the U.S. Geological Survey. Figures 10 and 15 are from [Journal of Climate (2018)](https://doi.org/10.1175/JCLI-D-17-0532.1). Figure 3 is from [JGR Oceans (2023)](https://doi.org/10.1029/2022JC019105).
+
+<details>
+<summary>Original template documentation</summary>
+
 # Academic Pages
 **Academic Pages is a GitHub Pages template for personal and professional portfolio-oriented websites.**
 
@@ -87,3 +112,5 @@ Unfortunately, one logistical issue with a template theme like Academic Pages th
 [![GitHub stars](https://img.shields.io/github/stars/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io)
 [![GitHub forks](https://img.shields.io/github/forks/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io/fork)
 </div>
+
+</details>

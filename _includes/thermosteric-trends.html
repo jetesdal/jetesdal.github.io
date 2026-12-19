@@ -1,0 +1,14 @@
+<table class="trends">
+  <caption>Global sea-level rise from thermal expansion
+    <span>1993–2021 · Upper 2,000 m · mm per year</span>
+  </caption>
+  <tbody>
+    {% for row in include.trends %}
+      <tr{% if row.reference %} class="reference"{% endif %}>
+        <th scope="row">{{ row.product }}{% if row.reference %}<small>Observation-based</small>{% endif %}</th>
+        <td class="scale-bar" aria-hidden="true"><span style="width: {{ row.rate | times: 50 }}%"></span></td>
+        <td>{{ row.rate }}</td>
+      </tr>
+    {% endfor %}
+  </tbody>
+</table>

@@ -1,0 +1,7 @@
+<ul class="profiles" aria-label="Contact and profiles">
+  <li><a href="mailto:{{ site.author.email }}">{% include symbol.html name="mail" %}Email</a></li>
+  <li><a href="{{ site.author.googlescholar | escape }}">{% include symbol.html name="cap" %}Google Scholar</a></li>
+  <li><a href="{{ site.author.orcid }}">{% include symbol.html name="orcid" %}ORCID</a></li>
+  <li><a href="https://github.com/{{ site.author.github }}">{% include symbol.html name="github" %}GitHub</a></li>
+  <li><a href="https://bsky.app/profile/{{ site.author.bluesky }}">Bluesky {% include symbol.html name="external" %}</a></li>
+</ul>

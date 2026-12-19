@@ -1,0 +1,10 @@
+{% assign p = include.paper %}
+<article class="record paper"{% if page.url == '/publications/' %} data-authors="{{ p.authors | escape }}"{% endif %}>
+  <div class="stamp">{% if p.preprint %}Accepted{% else %}{{ p.releaseDate }}{% endif %}</div>
+  <div>
+    <h3><a href="{{ p.doi | default: p.preprint | escape }}">{{ p.title | escape }} {% include symbol.html name="external" %}</a></h3>
+    <p class="venue"><em>{{ p.publisher | escape }}</em>{% if p.volume %}, {{ p.volume }}{% if p.issue %}({{ p.issue }}){% endif %}, {{ p.pages }}{% endif %}
+      {% if p.preprint %} · <a href="{{ p.preprint }}">Preprint</a>{% else %} · <a href="{{ p.doi }}">DOI {{ p.doi | remove: 'https://doi.org/' }}</a>{% endif %}
+    </p>
+  </div>
+</article>

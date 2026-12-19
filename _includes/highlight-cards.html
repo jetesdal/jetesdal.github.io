@@ -1,0 +1,59 @@
+{% assign items = site.highlights | where_exp: 'item', 'item.part_of == nil' | sort: 'publication_date' | reverse %}
+{% if include.home and items.size > 0 %}
+  {% assign feature = items | first %}
+  <section class="hero{% if feature.thermosteric_trends %} trend-hero{% endif %}" aria-labelledby="headline">
+    {% unless feature.thermosteric_trends %}
+      <img class="hero-image" src="{{ feature.image | relative_url }}" fetchpriority="high" alt="{{ feature.alt | escape }}">
+    {% endunless %}
+    <div class="wrap hero-copy">
+      <div>
+        <p class="eyebrow">{% include research-date.html item=feature %}</p>
+        <h1 id="headline"><a href="{{ feature.url | relative_url }}">{{ feature.title }}</a></h1>
+        <a class="read" href="{{ feature.url | relative_url }}">{{ feature.action | default: 'Read more' }} {% include symbol.html name="arrow" %}</a>
+      </div>
+      {% if feature.thermosteric_trends %}
+        {% include thermosteric-trends.html trends=feature.thermosteric_trends %}
+      {% endif %}
+    </div>
+    {% if feature.credit %}<span class="credit">{% include symbol.html name="globe" %} {{ feature.credit }}</span>{% endif %}
+  </section>
+  {% assign items = items | slice: 1, 3 %}
+{% endif %}
+{% if items.size > 0 %}
+  <section class="{% if include.home %}wrap highlights{% else %}research-list{% endif %}" id="highlights" aria-label="Research in reverse chronological order">
+    {% if include.home %}
+      <div class="section-head">
+        <h2>Research highlights</h2>
+        <a class="more" href="{{ '/research/' | relative_url }}">All research {% include symbol.html name="arrow" %}</a>
+      </div>
+    {% endif %}
+    {% assign latest_software = items | where: 'kind', 'Software' | first %}
+    <ol class="stories"{% unless include.home %} id="topics"{% endunless %}>
+      {% for item in items %}
+        <li{% if item.url == latest_software.url %} id="software"{% endif %}>
+          <a class="story" href="{{ item.url | relative_url }}">
+            <div class="cover {{ item.cover }}">
+              <img src="{{ item.image | relative_url }}" alt="">
+              {% if item.kind == 'Animation' %}<span class="play-icon" aria-hidden="true">▶</span>{% endif %}
+            </div>
+            <div class="story-copy">
+              <span class="kind">{% include research-date.html item=item %}</span>
+              {% if include.home %}
+                <h3>{{ item.title }}</h3>
+              {% else %}
+                <h2>{{ item.title }}</h2>
+                <p>{{ item.description }}</p>
+              {% endif %}
+            </div>
+          </a>
+          {% unless include.home %}
+            {% assign related = site.highlights | where: 'part_of', item.url %}
+            {% for extra in related %}
+              <a class="more related" href="{{ extra.url | relative_url }}">{{ extra.kind }} · {{ extra.title }} {% include symbol.html name="arrow" %}</a>
+            {% endfor %}
+          {% endunless %}
+        </li>
+      {% endfor %}
+    </ol>
+  </section>
+{% endif %}

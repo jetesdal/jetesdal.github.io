@@ -1,0 +1,17 @@
+---
+layout: ocean
+kind: Software
+title: Projecting sea level with FACTS
+description: FACTS combines projections of sea-level change from ocean warming, circulation changes, land ice loss and vertical land motion.
+publication_date: "2023-07-21"
+image: /images/facts-projections.png
+cover: facts
+---
+{% assign tool = site.data.cv.software | where: 'name', 'FACTS' | first %}
+<p class="lead">The Framework for Assessing Changes To Sea-level (FACTS) combines estimates of the processes that change sea level at a particular location.</p>
+<p>Updates to the sterodynamic module support comparisons of how ocean warming and circulation changes contribute to the spread of <a href="{{ '/highlights/regional-sea-level/' | relative_url }}">regional sea-level projections</a>.</p>
+<figure>
+  <a href="{{ page.image | relative_url }}"><img src="{{ page.image | relative_url }}" alt="Time series and distributions of projected sea-level changes at New York, with the contribution of each process to uncertainty."></a>
+  <figcaption>Projections for New York City under SSP2-4.5. The lower panels show how the sources of uncertainty change through the century for three different treatments of Antarctic ice loss. <a href="{{ page.image | relative_url }}">View the full-size figure</a>.</figcaption>
+</figure>
+<p><a href="{{ tool.url }}">FACTS on GitHub</a> · <a href="{{ tool.url }}/releases/tag/v1.0.0">Version 1.0 release</a> · <a href="https://doi.org/10.5194/gmd-16-7461-2023">Framework paper</a></p>

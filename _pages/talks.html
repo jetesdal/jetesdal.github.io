@@ -1,16 +1,23 @@
 ---
-layout: archive
-title: "Talks and presentations"
+title: Talks and posters
 permalink: /talks/
-author_profile: true
+layout: ocean
+description: Conference presentations, posters and research seminars on ocean circulation and sea level.
+redirect_from:
+  - /year-archive/
+  - /wordpress/blog-posts/
+  - /talkmap.html
 ---
-
-{% if site.talkmap_link == true %}
-
-<p style="text-decoration:underline;"><a href="/talkmap.html">See a map of all the places I've given a talk!</a></p>
-
-{% endif %}
-
-{% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
+{% assign months = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec' | split: ' ' %}
+{% for talk in site.data.cv.presentations %}
+  {% assign year = talk.date | slice: 0,4 %}
+  {% assign month = talk.date | slice: 5,2 | minus: 1 %}
+  <article class="record">
+    <time class="stamp" datetime="{{ talk.date }}">{{ months[month] }} {{ year }}</time>
+    <div>
+      <h2 class="record-title">{% if talk.url %}<a href="{{ talk.url }}">{{ talk.name | escape }} {% include symbol.html name="external" %}</a>{% else %}{{ talk.name | escape }}{% endif %}</h2>
+      <p class="venue">{{ talk.event | escape }}{% if talk.location %} · {{ talk.location | escape }}{% endif %}</p>
+      {% if talk.url %}<a class="resource" href="{{ talk.url }}">{% if talk.url contains 'ipostersessions' %}View poster{% else %}Read abstract{% endif %} {% include symbol.html name="external" %}</a>{% endif %}
+    </div>
+  </article>
 {% endfor %}

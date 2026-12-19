@@ -1,0 +1,17 @@
+---
+layout: ocean
+kind: Software
+title: Water mass transformation with xwmt
+description: This Python package uses xarray to calculate how heat and freshwater exchanges move seawater between density classes.
+publication_date: "2022-08-10"
+image: /images/xwmt-seasonal.png
+cover: seasonal
+---
+{% assign tool = site.data.cv.software | where: 'name', 'xwmt' | first %}
+<p class="lead">Cooling and evaporation make surface waters denser. Warming and freshwater input make them lighter. Water mass transformation measures the rate at which seawater crosses density thresholds.</p>
+<p>The Python package xwmt uses xarray to calculate these rates from model output. Its surface calculations were used to investigate the <a href="{{ '/highlights/southern-ocean/' | relative_url }}">overturning circulation in the Southern Ocean</a>.</p>
+<figure>
+  <img src="{{ page.image | relative_url }}" alt="Monthly water mass transformation rates in CM4. Red and blue bands shift across density classes through the year.">
+  <figcaption>Seasonal cycle of surface water mass transformation in the CM4 climate model. Each column represents one month and each row a density class. Rates are expressed in sverdrups.</figcaption>
+</figure>
+<p><a href="{{ tool.url }}">xwmt on GitHub</a> · <a href="{{ tool.url }}/releases/tag/v0.0.1">First release</a> · <a href="https://xwmt.readthedocs.io/">Documentation</a></p>

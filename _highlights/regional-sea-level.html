@@ -1,0 +1,18 @@
+---
+layout: ocean
+kind: Preprint
+title: Regional sea-level projections
+description: Changes in ocean density and circulation account for much of the uncertainty in projected sea-level rise along many coastlines by 2050.
+publication_date: "2025-05-15"
+image: /images/regional-projections.png
+cover: regional
+---
+{% assign paper = site.data.cv.accepted | concat: site.data.cv.publications | where: 'topic', 'regional-sea-level' | first %}
+<p class="lead">Ocean warming, changes in salinity and shifting currents all affect how fast sea level rises along a particular coast. Together, these effects are called sterodynamic sea-level change.</p>
+<p>How much of the uncertainty in regional projections comes from these ocean processes? One way to estimate their contribution is to compare the spread of sea-level projections with and without sterodynamic changes.</p>
+<figure>
+  <a href="{{ page.image | relative_url }}"><img src="{{ page.image | relative_url }}" alt="Three maps of the fraction of sea-level variance attributed to sterodynamic changes in 2050, each using a different Antarctic ice sheet model."></a>
+  <figcaption>Fraction of projected sea-level variance attributed to sterodynamic changes in 2050 under the SSP2-4.5 scenario. Darker blue indicates a larger fraction. <a href="{{ page.image | relative_url }}">View full-size maps</a>.</figcaption>
+</figure>
+<p>Along the U.S. East Coast and the Atlantic coast of Europe, differences in how models project ocean changes account for a large share of the uncertainty by mid-century.</p>
+<p><a class="more" href="{{ paper.doi | default: paper.preprint }}">Read the {% if paper.doi %}paper{% else %}preprint{% endif %} {% include symbol.html name="external" %}</a></p>

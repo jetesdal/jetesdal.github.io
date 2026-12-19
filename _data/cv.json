@@ -1,152 +1,512 @@
 {
   "basics": {
-    "name": "Your Sidebar Name",
-    "email": "none@example.org",
-    "phone": "",
-    "website": "https://academicpages.github.io",
-    "summary": "Currently employed at Red Brick University. Short biography for the left-hand sidebar",
+    "name": "Jan-Erik Tesdal",
+    "email": "janerik.tesdal@cmcc.it",
+    "website": "https://jetesdal.github.io",
+    "summary": "Ocean scientist at CMCC",
     "location": {
-      "address": "",
-      "postalCode": "",
-      "city": "Earth",
-      "countryCode": "US",
-      "region": ""
+      "city": "Bologna",
+      "countryCode": "IT"
     },
     "profiles": [
       {
         "network": "Google Scholar",
         "username": "",
-        "url": "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+        "url": "https://scholar.google.com/citations?user=JfUiklYAAAAJ&hl=en"
       },
       {
         "network": "ORCID",
         "username": "",
-        "url": "http://orcid.org/yourorcidurl"
+        "url": "https://orcid.org/0000-0002-1702-0097"
       },
       {
         "network": "GitHub",
-        "username": "academicpages",
-        "url": "https://github.com/academicpages"
+        "username": "jetesdal",
+        "url": "https://github.com/jetesdal"
       }
     ]
   },
-  "work": [],
-  "education": [
+  "work": [
     {
-      "institution": "GitHub University",
-      "area": "Ph.D in Version Control Theory",
-      "studyType": "",
-      "startDate": "",
-      "endDate": "2018",
-      "gpa": null,
-      "courses": []
+      "position": "Scientist",
+      "startDate": "10/2025",
+      "endDate": "present",
+      "organization": "CMCC Foundation – Euro-Mediterranean Center on Climate Change",
+      "location": "Bologna, Italy"
     },
     {
-      "institution": "GitHub University",
-      "area": "M.S. in Jekyll",
-      "studyType": "",
-      "startDate": "",
-      "endDate": "2014",
-      "gpa": null,
-      "courses": []
+      "position": "Associate Research Scholar",
+      "startDate": "10/2024",
+      "endDate": "10/2025",
+      "organization": "Princeton University, Program in Atmospheric and Oceanic Sciences",
+      "location": "Princeton, NJ, USA"
     },
     {
-      "institution": "GitHub University",
-      "area": "B.S. in GitHub",
-      "studyType": "",
-      "startDate": "",
-      "endDate": "2012",
-      "gpa": null,
-      "courses": []
+      "position": "Postdoctoral Research Scholar",
+      "startDate": "10/2020",
+      "endDate": "10/2024",
+      "organization": "Princeton University, Program in Atmospheric and Oceanic Sciences",
+      "location": "Princeton, NJ, USA"
     }
   ],
-  "skills": [],
-  "languages": [],
-  "interests": [],
-  "references": [],
+  "education": [
+    {
+      "institution": "Columbia University",
+      "area": "Ph.D., Earth and Environmental Sciences",
+      "studyType": "Ph.D.",
+      "startDate": "2014",
+      "endDate": "2020",
+      "summary": "Thesis: Circulation changes associated with freshwater and heat content variability and implications for biological productivity in the subpolar North Atlantic Ocean",
+      "location": "New York, NY, USA"
+    },
+    {
+      "institution": "University of Victoria",
+      "area": "M.Sc., Earth and Ocean Sciences",
+      "studyType": "M.Sc.",
+      "startDate": "2011",
+      "endDate": "2014",
+      "summary": "Thesis: The spatial and temporal distribution of oceanic dimethylsulfide and its effects on atmospheric composition and aerosol forcing",
+      "location": "Victoria, BC, Canada"
+    },
+    {
+      "institution": "McGill University",
+      "area": "B.Sc., Earth System Science, with distinction",
+      "studyType": "B.Sc.",
+      "startDate": "2007",
+      "endDate": "2011",
+      "summary": "Thesis: A global database of marine nitrogen isotope sediment records",
+      "location": "Montréal, QC, Canada",
+      "studyAbroad": "University of St Andrews, Scotland, UK (January–May 2010)"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Ocean modelling",
+      "detail": "NEMO, CICE, MOM6 and MITgcm"
+    },
+    {
+      "name": "Scientific computing",
+      "detail": "Python (xarray, pandas, xgcm), Fortran, MATLAB, R, SQL, NetCDF, Linux, Bash, Git, Jupyter and high-performance computing"
+    },
+    {
+      "name": "Communication",
+      "detail": "LaTeX, Adobe Creative Suite and Final Cut Pro"
+    }
+  ],
+  "languages": "German and English (fluent), Norwegian (advanced), French (intermediate), Mandarin (basic)",
   "publications": [
     {
-      "name": "Paper Title Number 1",
-      "publisher": "Journal 1",
-      "releaseDate": "2009-10-01",
-      "website": "http://academicpages.github.io/files/paper1.pdf",
-      "summary": "This paper is about the number 1. The number 2 is left for future work."
+      "authors": "Felikson, D., Rounce, D. R., Fasullo, J., et al. (including Tesdal, J.-E.).",
+      "title": "Progress and future directions in constraining uncertainties in sea-level projections using observations",
+      "publisher": "Nature Climate Change",
+      "volume": "15",
+      "pages": "1039–1051",
+      "releaseDate": "2025",
+      "doi": "https://doi.org/10.1038/s41558-025-02437-4"
     },
     {
-      "name": "Paper Title Number 2",
-      "publisher": "Journal 1",
-      "releaseDate": "2010-10-01",
-      "website": "http://academicpages.github.io/files/paper2.pdf",
-      "summary": "This paper is about the number 2. The number 3 is left for future work."
+      "authors": "Griffies, S. M., Adcroft, A., Beadling, R. L., et al. (including Tesdal, J.-E.).",
+      "title": "The GFDL-CM4X climate model hierarchy, Part I: Model description and thermal properties",
+      "publisher": "Journal of Advances in Modeling Earth Systems",
+      "volume": "17",
+      "pages": "e2024MS004861",
+      "releaseDate": "2025",
+      "doi": "https://doi.org/10.1029/2024MS004861"
     },
     {
-      "name": "Paper Title Number 3",
-      "publisher": "Journal 1",
-      "releaseDate": "2015-10-01",
-      "website": "http://academicpages.github.io/files/paper3.pdf",
-      "summary": "This paper is about the number 3. The number 4 is left for future work."
+      "authors": "Griffies, S. M., Adcroft, A., Beadling, R. L., et al. (including Tesdal, J.-E.).",
+      "title": "The GFDL-CM4X climate model hierarchy, Part II: Case studies",
+      "publisher": "Journal of Advances in Modeling Earth Systems",
+      "volume": "17",
+      "pages": "e2024MS004862",
+      "releaseDate": "2025",
+      "doi": "https://doi.org/10.1029/2024MS004862"
     },
     {
-      "name": "Paper Title Number 4",
-      "publisher": "GitHub Journal of Bugs",
-      "releaseDate": "2024-02-17",
-      "website": "http://academicpages.github.io/files/paper3.pdf",
-      "summary": "This paper is about fixing template issue #693."
+      "authors": "Drake, H. F., Bailey, S., Dussin, R., Griffies, S. M., Krasting, J., MacGilchrist, G., Stanley, G., Tesdal, J.-E., & Zika, J. D.",
+      "title": "Water mass transformation budgets in finite-volume generalized vertical coordinate ocean models",
+      "publisher": "Journal of Advances in Modeling Earth Systems",
+      "volume": "17",
+      "issue": "3",
+      "releaseDate": "2025",
+      "doi": "https://doi.org/10.1029/2024MS004383",
+      "pages": "e2024MS004383"
+    },
+    {
+      "authors": "Krasting, J. P., Griffies, S. M., Tesdal, J.-E., MacGilchrist, G., Beadling, R. L., & Little, C. M.",
+      "title": "Steric sea level rise and relationships with model drift and water mass representation in GFDL CM4 and ESM4",
+      "publisher": "Journal of Climate",
+      "volume": "37",
+      "issue": "24",
+      "pages": "6563–6583",
+      "releaseDate": "2024",
+      "doi": "https://doi.org/10.1175/JCLI-D-23-0591.1"
+    },
+    {
+      "authors": "Tesdal, J.-E., MacGilchrist, G. A., Beadling, R. L., Griffies, S. M., Krasting, J. P., & Durack, P. J.",
+      "title": "Revisiting interior water mass responses to surface forcing changes and the subsequent effects on overturning in the Southern Ocean",
+      "publisher": "Journal of Geophysical Research: Oceans",
+      "volume": "128",
+      "issue": "3",
+      "releaseDate": "2023",
+      "doi": "https://doi.org/10.1029/2022JC019105",
+      "pages": "e2022JC019105"
+    },
+    {
+      "authors": "Tesdal, J.-E., Ducklow, H. W., Goes, J. I., & Yashayaev, I.",
+      "title": "Recent nutrient enrichment and high biological productivity in the Labrador Sea is tied to enhanced winter convection",
+      "publisher": "Progress in Oceanography",
+      "volume": "206",
+      "pages": "102848",
+      "releaseDate": "2022",
+      "doi": "https://doi.org/10.1016/j.pocean.2022.102848"
+    },
+    {
+      "authors": "Beadling, R. L., Krasting, J. P., Griffies, S. M., Hurlin, W. J., Bronselaer, B., Russell, J. L., MacGilchrist, G. A., Tesdal, J.-E., & Winton, M.",
+      "title": "Importance of the Antarctic Slope Current in the Southern Ocean response to ice sheet melt and wind stress change",
+      "publisher": "Journal of Geophysical Research: Oceans",
+      "volume": "127",
+      "issue": "5",
+      "releaseDate": "2022",
+      "doi": "https://doi.org/10.1029/2021JC017608",
+      "pages": "e2021JC017608"
+    },
+    {
+      "authors": "Tesdal, J.-E. & Abernathey, R. P.",
+      "title": "Drivers of local ocean heat content variability in ECCOv4",
+      "publisher": "Journal of Climate",
+      "volume": "34",
+      "issue": "8",
+      "pages": "2941–2956",
+      "releaseDate": "2021",
+      "doi": "https://doi.org/10.1175/JCLI-D-20-0058.1"
+    },
+    {
+      "authors": "Tesdal, J.-E. & Haine, T. W. N.",
+      "title": "Dominant terms in the freshwater and heat budgets of the subpolar North Atlantic Ocean and Nordic Seas from 1992 to 2015",
+      "publisher": "Journal of Geophysical Research: Oceans",
+      "volume": "125",
+      "issue": "10",
+      "releaseDate": "2020",
+      "doi": "https://doi.org/10.1029/2020JC016435",
+      "pages": "e2020JC016435"
+    },
+    {
+      "authors": "Koul, V., Tesdal, J.-E., Bersch, M., Hátún, H., Brune, S., Borchert, L., Haak, H., Schrum, C., & Baehr, J.",
+      "title": "Unraveling the choice of the North Atlantic subpolar gyre index",
+      "publisher": "Scientific Reports",
+      "volume": "10",
+      "issue": "1",
+      "pages": "1005",
+      "releaseDate": "2020",
+      "doi": "https://doi.org/10.1038/s41598-020-57790-5"
+    },
+    {
+      "authors": "Tesdal, J.-E., Abernathey, R. P., Goes, J. I., Gordon, A. L., & Haine, T. W. N.",
+      "title": "Salinity trends within the upper layers of the subpolar North Atlantic",
+      "publisher": "Journal of Climate",
+      "volume": "31",
+      "issue": "7",
+      "pages": "2675–2698",
+      "releaseDate": "2018",
+      "doi": "https://doi.org/10.1175/JCLI-D-17-0532.1"
+    },
+    {
+      "authors": "Tesdal, J.-E., Christian, J. R., Monahan, A. H., & von Salzen, K.",
+      "title": "Sensitivity of modelled sulfate aerosol and its radiative effect on climate to ocean DMS concentration and air–sea flux",
+      "publisher": "Atmospheric Chemistry and Physics",
+      "volume": "16",
+      "issue": "17",
+      "pages": "10847–10864",
+      "releaseDate": "2016",
+      "doi": "https://doi.org/10.5194/acp-16-10847-2016"
+    },
+    {
+      "authors": "Tesdal, J.-E., Christian, J. R., Monahan, A. H., & von Salzen, K.",
+      "title": "Evaluation of diverse approaches for estimating sea-surface DMS concentration and air–sea exchange at global scale",
+      "publisher": "Environmental Chemistry",
+      "volume": "13",
+      "issue": "2",
+      "pages": "390–412",
+      "releaseDate": "2016",
+      "doi": "https://doi.org/10.1071/EN14255"
+    },
+    {
+      "authors": "Galbraith, E. D., Kienast, M., & the NICOPP working group (including Tesdal, J.-E.).",
+      "title": "The acceleration of oceanic denitrification during deglacial warming",
+      "publisher": "Nature Geoscience",
+      "volume": "6",
+      "issue": "7",
+      "pages": "579–584",
+      "releaseDate": "2013",
+      "doi": "https://doi.org/10.1038/ngeo1832"
+    },
+    {
+      "authors": "Tesdal, J.-E., Galbraith, E. D., & Kienast, M.",
+      "title": "Nitrogen isotopes in bulk marine sediment: Linking seafloor observations with subseafloor records",
+      "publisher": "Biogeosciences",
+      "volume": "10",
+      "issue": "1",
+      "pages": "101–118",
+      "releaseDate": "2013",
+      "doi": "https://doi.org/10.5194/bg-10-101-2013"
     }
   ],
   "presentations": [
     {
-      "name": "Talk 1 on Relevant Topic in Your Field",
-      "event": "UC San Francisco, Department of Testing",
-      "date": "2012-03-01",
-      "location": "San Francisco, CA, USA",
-      "description": ""
+      "name": "How ocean reanalysis can be used to constrain CMIP projections",
+      "event": "Talk at the ESYDA Annual Meeting, CMCC",
+      "date": "2026-05"
     },
     {
-      "name": "Tutorial 1 on Relevant Topic in Your Field",
-      "event": "UC-Berkeley Institute for Testing Science",
-      "date": "2013-03-01",
-      "location": "Berkeley, CA, USA",
-      "description": ""
+      "name": "Constraining sea-level projections with ocean reanalyses: Prospects and challenges",
+      "event": "Internal seminar, CMCC",
+      "date": "2026-04"
     },
     {
-      "name": "Talk 2 on Relevant Topic in Your Field",
-      "event": "London School of Testing",
-      "date": "2014-02-01",
-      "location": "London, UK",
-      "description": ""
+      "name": "Structural Uncertainty versus Bias in Ocean Reanalysis Estimates of Thermosteric Sea-Level Rise",
+      "event": "Poster DO14B-V3003, Ocean Sciences Meeting",
+      "date": "2026-02-23",
+      "location": "Glasgow, UK",
+      "url": "https://osm26.ipostersessions.com/?s=0C-31-11-5E-E2-C6-34-51-59-32-12-15-DF-94-5B-E3",
+      "authors": "Tesdal, J.-E., Krasting, J. P., Griffies, S. M., Cipollone, A., & Lu, F."
     },
     {
-      "name": "Conference Proceeding talk 3 on Relevant Topic in Your Field",
-      "event": "Testing Institute of America 2014 Annual Conference",
-      "date": "2014-03-01",
-      "location": "Los Angeles, CA, USA",
-      "description": ""
+      "name": "The contribution of sterodynamic changes to the uncertainty of regional sea-level projections over the 21st century",
+      "event": "Poster at the GFDL Lab Review",
+      "date": "2025-01-28",
+      "location": "Princeton, NJ, USA"
+    },
+    {
+      "name": "Sterodynamic Sea Level Uncertainty in 21st Century Climate Projections",
+      "event": "Talk at AGU Annual Meeting",
+      "date": "2024-12-13",
+      "location": "Washington, D.C., USA"
+    },
+    {
+      "name": "The defining roles of sterodynamic sea level in future climate projections",
+      "event": "Talk at NOAA Sea Level Symposium",
+      "date": "2024-05-10",
+      "location": "Virtual"
+    },
+    {
+      "name": "The defining roles of sterodynamic sea level in future climate projections",
+      "event": "Talk at EGU General Assembly",
+      "date": "2024-04-19",
+      "location": "Vienna, Austria",
+      "url": "https://doi.org/10.5194/egusphere-egu24-21107"
+    },
+    {
+      "name": "Lunchtime Seminar at GFDL",
+      "event": "Talk at GFDL Lunchtime Seminar",
+      "date": "2024-03-20",
+      "location": "Princeton, NJ, USA"
+    },
+    {
+      "name": "Water Mass Budgets in MOM6",
+      "event": "GFDL Ocean and Cryosphere Division Meeting",
+      "date": "2023-05-24",
+      "location": "Princeton, NJ, USA"
+    },
+    {
+      "name": "The Importance of Freshwater in the High-Latitude Oceans",
+      "event": "Co-presenter at the Polar Climate Interest Group",
+      "date": "2023-05-23",
+      "location": "Princeton, NJ, USA"
+    },
+    {
+      "name": "The Dependence of Mean State Sea Level Simulation on Ocean Model Resolution",
+      "event": "Poster at Delft Sea Level Summer School",
+      "date": "2022-08-29",
+      "location": "Delft, Netherlands"
+    },
+    {
+      "name": "A climate model-based study of the transient response of deep Southern Ocean circulation and water mass volumes based on changes in wind stress and Antarctic ice sheet melt",
+      "event": "Talk at SOCCOM Annual Meeting",
+      "date": "2022-06-16",
+      "location": "Princeton, NJ, USA"
+    },
+    {
+      "name": "Transient response of surface-forced water mass transformation over the Southern Ocean and its connection to overturning and ventilation",
+      "event": "Talk at EGU General Assembly",
+      "date": "2022-05-25",
+      "location": "Vienna, Austria",
+      "url": "https://doi.org/10.5194/egusphere-egu22-13273"
+    },
+    {
+      "name": "Assessing model evolution and bias using a watermass transformation framework",
+      "event": "Model Diagnostics Task Force (MDTF) Meeting",
+      "date": "2022-04-04",
+      "location": "Virtual"
+    },
+    {
+      "name": "Transient response of water mass transformation over the Southern Ocean and its connection to overturning",
+      "event": "Talk at Ocean Sciences Meeting",
+      "date": "2022-03-03",
+      "location": "Virtual"
+    },
+    {
+      "name": "Water mass transformation and its connection to ventilation and overturning",
+      "event": "GFDL Ocean and Cryosphere Division Meeting",
+      "date": "2021-06-23",
+      "location": "Virtual"
+    },
+    {
+      "name": "A diagnostic tool for spatiotemporal water mass transformation analysis",
+      "event": "Talk at CESM Working Group Meetings",
+      "date": "2021-02-01",
+      "location": "Virtual"
+    },
+    {
+      "name": "Dominant terms in the freshwater and heat budgets of the subpolar North Atlantic Ocean and Nordic Seas from 1992 to 2015",
+      "event": "Invited talk at Geophysical Fluid Dynamics Laboratory",
+      "date": "2020-07-22",
+      "location": "Virtual"
+    },
+    {
+      "name": "Salinity trends within the upper layers of the subpolar North Atlantic",
+      "event": "Invited talk at Johns Hopkins University",
+      "date": "2018-10-17",
+      "location": "Baltimore, MD, USA"
+    },
+    {
+      "name": "Salinity trends within the upper layers of the subpolar North Atlantic",
+      "event": "Poster at AGU Fall Meeting",
+      "date": "2017-12-13",
+      "location": "New Orleans, LA, USA"
+    },
+    {
+      "name": "Freshening and stratification in the subpolar North Atlantic: Possible effects on Chlorophyll-a concentrations and NPP",
+      "event": "Poster at Ocean Carbon and Biogeochemistry Summer Workshop",
+      "date": "2017-06-27",
+      "location": "Woods Hole, MA, USA"
+    },
+    {
+      "name": "Mining an Ocean of Data: Application of modern statistical methods for addressing physical and biological oceanography questions",
+      "event": "Poster at Natural Sciences and Data Sciences Interface Workshop",
+      "date": "2015-03-01",
+      "location": "New York, NY, USA"
+    },
+    {
+      "name": "The spatial and temporal distribution of oceanic dimethylsulfide and its effects on marine aerosols",
+      "event": "Poster at AGU Fall Meeting",
+      "date": "2013-12-01",
+      "location": "San Francisco, CA, USA"
+    },
+    {
+      "name": "The spatial and temporal distribution of oceanic dimethylsulfide and its effects on marine aerosols",
+      "event": "Poster at Joint Scientific Congress of CMOS, CGU and CWRA",
+      "date": "2013-05-01",
+      "location": "Saskatoon, SK, Canada"
+    },
+    {
+      "name": "The NICOPP Downcore Database",
+      "event": "Talk at Nitrogen Cycle in the Ocean, Past and Present (NICOPP) workshop",
+      "date": "2011-07-01",
+      "location": "Halifax, NS, Canada"
     }
   ],
   "teaching": [
     {
-      "course": "Teaching experience 1",
-      "institution": "University 1, Department",
-      "date": "2014-01-01",
-      "role": "Undergraduate course",
-      "description": ""
+      "course": "Earth's Environmental Systems: Life Systems",
+      "institution": "Columbia University",
+      "date": "2018-01",
+      "role": "Teaching Assistant",
+      "description": "Graded exams and assignments and taught tutorials."
     },
     {
-      "course": "Teaching experience 2",
-      "institution": "University 1, Department",
-      "date": "2015-01-01",
-      "role": "Workshop",
-      "description": ""
+      "course": "Physical Oceanography",
+      "institution": "Columbia University",
+      "date": "2016-09",
+      "role": "Teaching Assistant",
+      "description": "Led weekly tutorials and assisted with homework assignments."
+    },
+    {
+      "course": "Science for Sustainable Development",
+      "institution": "Columbia University",
+      "date": "2015-09",
+      "role": "Teaching Assistant",
+      "description": "Co-taught lectures, offered supplementary instruction and office hours, and graded coursework"
+    },
+    {
+      "course": "Investigating the Earth System",
+      "institution": "McGill University",
+      "date": "2010-08",
+      "role": "Teaching Assistant",
+      "description": "Provided MATLAB support, graded exams and assignments, and taught a tutorial."
     }
   ],
-  "portfolio": [
+  "software": [
     {
-      "name": "Portfolio item number 1",
-      "category": "portfolio",
-      "date": "",
-      "url": "",
-      "description": "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
+      "name": "xwmt",
+      "url": "https://github.com/NOAA-GFDL/xwmt",
+      "detail": "Contributed to this Python package for water mass transformation analysis with xarray."
+    },
+    {
+      "name": "FACTS",
+      "url": "https://github.com/radical-collaboration/facts",
+      "detail": "Updated the sterodynamic module of the Framework for Assessing Changes To Sea-level."
+    }
+  ],
+  "accepted": [
+    {
+      "authors": "Tesdal, J.-E., Krasting, J. P., Kopp, R. E., Hermans, T. H. J., Kumar, P., Sweet, W. V., & Griffies, S. M.",
+      "title": "The contribution of sterodynamic changes to the uncertainty of regional sea-level projections over the 21st century",
+      "publisher": "AGU Advances",
+      "preprint": "https://doi.org/10.22541/essoar.174729528.84639181/v1",
+      "topic": "regional-sea-level"
+    },
+    {
+      "authors": "Milward, J., Beadling, R. L., Krasting, J. P., Steinberg, J. M., Griffies, S. M., Tesdal, J.-E., MacGilchrist, G. A., Martin, T., & MacIsaac, J.",
+      "title": "Steric Sea-Level Response to Antarctic Freshwater Forcing",
+      "publisher": "Journal of Geophysical Research: Oceans",
+      "preprint": "https://doi.org/10.22541/essoar.15001981/v1"
+    }
+  ],
+  "mentoring": [
+    {
+      "date": "Summer 2024",
+      "role": "Co-mentor",
+      "program": "NOAA William M. Lapenta Student Internship Program",
+      "detail": "Co-mentored an intern with Jacob Steinberg. The intern compared regional sea-level variability in satellite observations and model output using hierarchical clustering."
+    }
+  ],
+  "awards": [
+    {
+      "date": "2023",
+      "name": "Top Viewed Article, Journal of Geophysical Research: Oceans, Wiley"
+    },
+    {
+      "date": "2017",
+      "name": "Outstanding Student Paper Award, AGU Fall Meeting"
+    },
+    {
+      "date": "2015 – 2018",
+      "name": "NASA Earth and Space Science Fellowship"
+    },
+    {
+      "date": "2014 – 2015",
+      "name": "Natural Sciences and Data Sciences Interface Grant"
+    },
+    {
+      "date": "2013",
+      "name": "Alfred and Adriana Potvin Graduate Scholarship in Ocean Sciences"
+    },
+    {
+      "date": "2013",
+      "name": "Bob Wright Graduate Scholarship"
+    },
+    {
+      "date": "2013",
+      "name": "ASL Environmental Sciences Best Student Poster Prize in Oceanography"
+    },
+    {
+      "date": "2010",
+      "name": "Science Undergraduate Research Award"
+    },
+    {
+      "date": "2009",
+      "name": "Jeffery Scholarship in Science"
     }
   ]
 }

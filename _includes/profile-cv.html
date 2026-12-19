@@ -1,0 +1,51 @@
+{% assign cv = site.data.cv %}
+<p class="lead">{{ site.author.employer }} · {{ site.author.location }}</p>
+<p class="cv-links"><a href="{{ '/files/cv.pdf' | relative_url }}">View full CV (PDF)</a> · <a href="{{ '/publications/' | relative_url }}">Publications</a> · <a href="{{ '/talks/' | relative_url }}">Talks and posters</a></p>
+<section class="group cv">
+  <h2>Previous and current employment</h2>
+  {% for job in cv.work %}
+    <div class="record">
+      <div class="stamp">{{ job.startDate }} – {{ job.endDate }}</div>
+      <div><h3>{{ job.position }}</h3><p>{{ job.organization }} · {{ job.location }}</p></div>
+    </div>
+  {% endfor %}
+</section>
+<section class="group cv">
+  <h2>Education</h2>
+  {% for degree in cv.education %}
+    <div class="record">
+      <div class="stamp">{{ degree.startDate }} – {{ degree.endDate }}</div>
+      <div>
+        <h3>{{ degree.area }}</h3>
+        <p>{{ degree.institution }} · {{ degree.location }}</p>
+        <p class="detail">{{ degree.summary }}</p>
+        {% if degree.studyAbroad %}<p class="detail">{{ degree.studyAbroad }}</p>{% endif %}
+      </div>
+    </div>
+  {% endfor %}
+</section>
+<section class="group cv">
+  <h2>Research software and skills</h2>
+  {% for tool in cv.software %}
+    <div class="record"><a class="stamp" href="{{ tool.url }}">{{ tool.name }} {% include symbol.html name="external" %}</a><div>{{ tool.detail }}</div></div>
+  {% endfor %}
+  {% for skill in cv.skills %}
+    <div class="record"><div class="stamp">{{ skill.name }}</div><div>{{ skill.detail }}</div></div>
+  {% endfor %}
+  <div class="record"><div class="stamp">Languages</div><div>{{ cv.languages }}</div></div>
+</section>
+<section class="group cv" id="teaching">
+  <h2>Mentoring and teaching</h2>
+  {% for item in cv.mentoring %}
+    <div class="record"><div class="stamp">{{ item.date }}</div><div><h3>{{ item.role }}, {{ item.program }}</h3><p>{{ item.detail }}</p></div></div>
+  {% endfor %}
+  {% for item in cv.teaching %}
+    <div class="record"><div class="stamp">{{ item.date | slice: 0,4 }}</div><div><h3>{{ item.course }}</h3><p>{{ item.role }}, {{ item.institution }}</p></div></div>
+  {% endfor %}
+</section>
+<section class="group cv">
+  <h2>Awards, fellowships and grants</h2>
+  {% for item in cv.awards %}
+    <div class="record"><div class="stamp">{{ item.date }}</div><div>{{ item.name }}</div></div>
+  {% endfor %}
+</section>

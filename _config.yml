@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "Jan-Erik Tesdal"
+title                    : "Ocean research"
 title_separator          : "-"
-name                     : &name "Dr. Jan-Erik Tesdal"
-description              : "Personal academic website of Dr. Jan-Erik Tesdal"
+name                     : &name "Ocean research"
+description              : "Ocean circulation, heat uptake and regional sea-level change explored through observations and climate models."
 url                      : https://jetesdal.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "jetesdal/jetesdal.github.io"
@@ -25,15 +25,15 @@ author:
   avatar           : "profile.jpeg"
   name             : "Jan-Erik Tesdal"
   pronouns         : # example: "she/her"  
-  bio              : "Associate Research Scholar at Princeton University and NOAA GFDL"
-  location         : "Philadelphia, PA"
-  employer         : "Princeton University"
+  bio              : "Ocean scientist at CMCC"
+  location         : "Bologna, Italy"
+  employer         : "CMCC Foundation"
   uri              : # URL
-  email            : "jt7058@princeton.edu" 
+  email            : "janerik.tesdal@cmcc.it"
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?user=JfUiklYAAAAJ&hl"
+  googlescholar    : "https://scholar.google.com/citations?user=JfUiklYAAAAJ&hl=en"
   impactstory      : # URL
   orcid            : "https://orcid.org/0000-0002-1702-0097"
   semantic         : # URL
@@ -88,7 +88,7 @@ publication_category:
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
-future                   : true
+future                   : false
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
 talkmap_link             : false      #change to true to add link to talkmap on talks page
 comments:
@@ -156,7 +156,6 @@ analytics:
 include:
   - .htaccess
   - _pages
-  - files
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
@@ -184,6 +183,37 @@ exclude:
   - README
   - tmp
   - vendor
+  # The site uses the profile data in _data/cv.json. Keep the starter
+  # examples, original high-resolution image and helper scripts out of the build.
+  - _posts
+  - _portfolio
+  - _publications
+  - _talks
+  - _teaching
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/cv-json.md
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/portfolio.html
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/teaching.html
+  - _pages/terms.md
+  - _pages/year-archive.html
+  - files/bibtex1.bib
+  - files/paper*.pdf
+  - files/slides*.pdf
+  - images/atlantic_vir_2015114_lrg.jpg
+  - CONTRIBUTING.md
+  - docker-compose.yaml
+  - scripts
+  - markdown_generator
+  - talkmap
+  - talkmap.py
+  - talkmap*.ipynb
 keep_files:
   - .git
   - .svn
@@ -213,17 +243,20 @@ kramdown:
 
 # These settings control the types of collections used by the template
 collections:
-  teaching:
+  highlights:
     output: true
+    permalink: /highlights/:name/
+  teaching:
+    output: false
     permalink: /:collection/:path/
   publications:
-    output: true
+    output: false
     permalink: /:collection/:path/
   portfolio:
-    output: true
+    output: false
     permalink: /:collection/:path/
   talks:
-    output: true
+    output: false
     permalink: /:collection/:path/
 
 
