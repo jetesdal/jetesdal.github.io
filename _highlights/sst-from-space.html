@@ -90,6 +90,15 @@ action: Watch the satellite passes
   <p>What happened on the other 98 days at the ring? On 61 days the satellite supplied a temperature only when the light was too weak. On 37 days neither file had a temperature there. The files alone cannot tell us whether clouds, the path of the satellite or earlier quality checks caused a particular gap.</p>
   <p>At the square in the Norwegian Sea (70°N, 5°E), the contrast is sharper. In June, the files contained a temperature on 19 days and the daytime map kept 11. In December, the files contained a temperature on <strong>23 days</strong>. The daytime map kept <strong>none</strong>.</p>
   <p>If I averaged all 97 daytime readings from that northern location, December would have no say in the answer. Before I compare two places on an annual temperature map, I want to know which seasons went into each average.</p>
+  <h2>Why do two pale bands cross the tropics?</h2>
+  <p>The equator gets about twelve hours of daylight even in December. Yet when I averaged six years of daytime counts between 10°S and 10°N, I found two dips in coverage, one near 127°W in the Pacific and the other near 53°E in the Indian Ocean. MetOp-A and MetOp-B cross the equator heading south at about <a href="https://www.esa.int/ESA_Multimedia/Images/2006/05/MetOp_and_NOAA_orbits">9:30 in the morning, local time</a>. At those longitudes, that’s almost exactly 18:00 and 06:00 UTC, the times when the files change over. Near the Azores, the two readings went into separate files. Now imagine a morning reading just after 06:00 UTC and a night reading at the same spot just before 18:00 UTC. Both would go into the <em>noon</em> file. If their quality flags match, <a href="https://osi-saf.eumetsat.int/sites/osi-saf.eumetsat.int/files/inline-files/osisaf_cdop2_ss1_pum_leo_sst_3_2.pdf#page=19">OSI SAF keeps the night reading</a>. My daylight test then removes it. That could explain why gaps keep appearing along the same two longitudes.</p>
+  <figure>
+    <a href="{{ '/images/sst-from-space-tracks.png' | relative_url }}" aria-label="View the full-size map of daytime SST coverage and MetOp tracks">
+      <img src="{{ '/images/sst-from-space-tracks.png' | relative_url }}" width="4293" height="2092" style="height: auto" loading="lazy" alt="Two pale strips of less frequent daytime sampling cross the tropical Pacific and Indian oceans where the estimated MetOp tracks meet the equator near the file cut-off times.">
+    </a>
+    <figcaption>The colours show how often my neural network produced a daytime SST estimate at each location, as a percentage of all 2,191 days from 2013 to 2018 on a 0.25° grid. I used observation times and viewing angles to reconstruct 4,415 southbound passes. The dots mark estimated satellite positions at 18:00 and 06:00 UTC. At each latitude, the orange lines enclose 90% of the tracks for each time. The median equator crossings fall within half a degree of the two dips. The files don’t show which individual readings were discarded. <a href="{{ '/images/sst-from-space-tracks.png' | relative_url }}">Full-size map</a></figcaption>
+  </figure>
+
   <p class="sst-source">Animations by Jan-Erik Tesdal using the COMET project’s gridded version of the <a href="https://podaac.jpl.nasa.gov/dataset/AVHRR_SST_METOP_B_GLB-OSISAF-L3C-v1.0">EUMETSAT OSI SAF MetOp-B AVHRR Level 3C sea surface temperature data</a> (2016, DOI 10.5067/GHGMB-3CO02).</p>
   <p><a href="{{ '/highlights/ocean-reanalysis/' | relative_url }}">How ocean reanalyses combine observations and models</a></p>
 </div>
@@ -98,7 +107,7 @@ action: Watch the satellite passes
   document.querySelectorAll('.sst-story figure').forEach(figure => {
     const video = figure.querySelector('video');
     const stops = figure.querySelector('.sst-stops');
-    if (!video.canPlayType('video/mp4; codecs="avc1.640028"')) return;
+    if (!video || !video.canPlayType('video/mp4; codecs="avc1.640028"')) return;
     const load = figure.querySelector('.sst-load');
     let pendingTime;
     let loading;
